@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.xlsx
+*.json
+
+# Saved models
+saved_models/*.pkl
+saved_models/*.h5
+saved_models/*.joblib
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit & logs
+.streamlit/
+logs/
+*.log
+
+# Environment files
+.env
+*.env
+
+# VSCode
+.vscode/
+
+# Build and dist
+build/
+dist/
+*.egg-info/
